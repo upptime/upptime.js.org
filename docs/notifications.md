@@ -107,6 +107,17 @@ To create a Microsoft Teams webhook URL, see the article [Create Incoming Webhoo
 To create a Gotify server, see the official [documentation](https://gotify.net/docs/index) of the [Gotify](https://gotify.net) project.
 The `NOTIFICATION_GOTIFY_URL` should not include `/` at the end of server URL.
 
+### Taskade
+
+| Environment variable              | Value                                    |
+| --------------------------------- | ---------------------------------------- |
+| `NOTIFICATION_TASKADE`            | Set to `true`                            |
+| `NOTIFICATION_TASKADE_TOKEN`      | Taskade personal access token            |
+| `NOTIFICATION_TASKADE_PROJECT_ID` | ID of the Taskade project for the tasks  |
+
+Each notification adds a task with the notification text at the top of the project. To create a personal access token, go to [Settings > API](https://www.taskade.com/settings/api) in Taskade.
+The project ID is the last part of the project URL, `https://www.taskade.com/d/<project ID>`.
+
 ### Custom webhook
 
 Tip: You can use [webhook.site](https://webhook.site) to test the webhook.
